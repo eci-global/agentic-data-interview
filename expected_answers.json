@@ -1,0 +1,385 @@
+{
+  "q1_approved_without_complete_receipt": {
+    "definition": "Distinct vendors with at least one invoice where approval_status='Approved' AND the linked PO has any line where qty_received < qty_ordered.",
+    "vendor_count": 73,
+    "vendors": [
+      {
+        "vendor_id": 2,
+        "vendor_name": "Vendor_2"
+      },
+      {
+        "vendor_id": 12,
+        "vendor_name": "Vendor_12"
+      },
+      {
+        "vendor_id": 15,
+        "vendor_name": "Vendor_15"
+      },
+      {
+        "vendor_id": 33,
+        "vendor_name": "Vendor_33"
+      },
+      {
+        "vendor_id": 35,
+        "vendor_name": "Vendor_35"
+      },
+      {
+        "vendor_id": 47,
+        "vendor_name": "Vendor_47"
+      },
+      {
+        "vendor_id": 59,
+        "vendor_name": "Vendor_59"
+      },
+      {
+        "vendor_id": 63,
+        "vendor_name": "Vendor_63"
+      },
+      {
+        "vendor_id": 67,
+        "vendor_name": "Vendor_67"
+      },
+      {
+        "vendor_id": 76,
+        "vendor_name": "Vendor_76"
+      },
+      {
+        "vendor_id": 84,
+        "vendor_name": "Vendor_84"
+      },
+      {
+        "vendor_id": 96,
+        "vendor_name": "Vendor_96"
+      },
+      {
+        "vendor_id": 97,
+        "vendor_name": "Vendor_97"
+      },
+      {
+        "vendor_id": 99,
+        "vendor_name": "Vendor_99"
+      },
+      {
+        "vendor_id": 102,
+        "vendor_name": "Vendor_102"
+      },
+      {
+        "vendor_id": 113,
+        "vendor_name": "Vendor_113"
+      },
+      {
+        "vendor_id": 122,
+        "vendor_name": "Vendor_122"
+      },
+      {
+        "vendor_id": 136,
+        "vendor_name": "Vendor_136"
+      },
+      {
+        "vendor_id": 141,
+        "vendor_name": "Vendor_141"
+      },
+      {
+        "vendor_id": 143,
+        "vendor_name": "Vendor_143"
+      },
+      {
+        "vendor_id": 154,
+        "vendor_name": "Vendor_154"
+      },
+      {
+        "vendor_id": 156,
+        "vendor_name": "Vendor_156"
+      },
+      {
+        "vendor_id": 163,
+        "vendor_name": "Vendor_163"
+      },
+      {
+        "vendor_id": 164,
+        "vendor_name": "Vendor_164"
+      },
+      {
+        "vendor_id": 167,
+        "vendor_name": "Vendor_167"
+      },
+      {
+        "vendor_id": 183,
+        "vendor_name": "Vendor_183"
+      },
+      {
+        "vendor_id": 189,
+        "vendor_name": "Vendor_189"
+      },
+      {
+        "vendor_id": 195,
+        "vendor_name": "Vendor_195"
+      },
+      {
+        "vendor_id": 200,
+        "vendor_name": "Vendor_200"
+      },
+      {
+        "vendor_id": 205,
+        "vendor_name": "Vendor_205"
+      },
+      {
+        "vendor_id": 214,
+        "vendor_name": "Vendor_214"
+      },
+      {
+        "vendor_id": 218,
+        "vendor_name": "Vendor_218"
+      },
+      {
+        "vendor_id": 219,
+        "vendor_name": "Vendor_219"
+      },
+      {
+        "vendor_id": 267,
+        "vendor_name": "Vendor_267"
+      },
+      {
+        "vendor_id": 271,
+        "vendor_name": "Vendor_271"
+      },
+      {
+        "vendor_id": 277,
+        "vendor_name": "Vendor_277"
+      },
+      {
+        "vendor_id": 280,
+        "vendor_name": "Vendor_280"
+      },
+      {
+        "vendor_id": 284,
+        "vendor_name": "Vendor_284"
+      },
+      {
+        "vendor_id": 288,
+        "vendor_name": "Vendor_288"
+      },
+      {
+        "vendor_id": 296,
+        "vendor_name": "Vendor_296"
+      },
+      {
+        "vendor_id": 303,
+        "vendor_name": "Vendor_303"
+      },
+      {
+        "vendor_id": 309,
+        "vendor_name": "Vendor_309"
+      },
+      {
+        "vendor_id": 320,
+        "vendor_name": "Vendor_320"
+      },
+      {
+        "vendor_id": 324,
+        "vendor_name": "Vendor_324"
+      },
+      {
+        "vendor_id": 340,
+        "vendor_name": "Vendor_340"
+      },
+      {
+        "vendor_id": 351,
+        "vendor_name": "Vendor_351"
+      },
+      {
+        "vendor_id": 355,
+        "vendor_name": "Vendor_355"
+      },
+      {
+        "vendor_id": 359,
+        "vendor_name": "Vendor_359"
+      },
+      {
+        "vendor_id": 362,
+        "vendor_name": "Vendor_362"
+      },
+      {
+        "vendor_id": 368,
+        "vendor_name": "Vendor_368"
+      },
+      {
+        "vendor_id": 378,
+        "vendor_name": "Vendor_378"
+      },
+      {
+        "vendor_id": 386,
+        "vendor_name": "Vendor_386"
+      },
+      {
+        "vendor_id": 390,
+        "vendor_name": "Vendor_390"
+      },
+      {
+        "vendor_id": 399,
+        "vendor_name": "Vendor_399"
+      },
+      {
+        "vendor_id": 407,
+        "vendor_name": "Vendor_407"
+      },
+      {
+        "vendor_id": 416,
+        "vendor_name": "Vendor_416"
+      },
+      {
+        "vendor_id": 422,
+        "vendor_name": "Vendor_422"
+      },
+      {
+        "vendor_id": 430,
+        "vendor_name": "Vendor_430"
+      },
+      {
+        "vendor_id": 438,
+        "vendor_name": "Vendor_438"
+      },
+      {
+        "vendor_id": 451,
+        "vendor_name": "Vendor_451"
+      },
+      {
+        "vendor_id": 456,
+        "vendor_name": "Vendor_456"
+      },
+      {
+        "vendor_id": 464,
+        "vendor_name": "Vendor_464"
+      },
+      {
+        "vendor_id": 470,
+        "vendor_name": "Vendor_470"
+      },
+      {
+        "vendor_id": 472,
+        "vendor_name": "Vendor_472"
+      },
+      {
+        "vendor_id": 473,
+        "vendor_name": "Vendor_473"
+      },
+      {
+        "vendor_id": 475,
+        "vendor_name": "Vendor_475"
+      },
+      {
+        "vendor_id": 476,
+        "vendor_name": "Vendor_476"
+      },
+      {
+        "vendor_id": 481,
+        "vendor_name": "Vendor_481"
+      },
+      {
+        "vendor_id": 486,
+        "vendor_name": "Vendor_486"
+      },
+      {
+        "vendor_id": 490,
+        "vendor_name": "Vendor_490"
+      },
+      {
+        "vendor_id": 495,
+        "vendor_name": "Vendor_495"
+      },
+      {
+        "vendor_id": 496,
+        "vendor_name": "Vendor_496"
+      },
+      {
+        "vendor_id": 499,
+        "vendor_name": "Vendor_499"
+      }
+    ]
+  },
+  "q2_net60_ap_exposure": {
+    "definition": "Sum of invoice amounts for vendors with payment_terms='Net 60' where invoice status != 'Paid'.",
+    "total_exposure": 5435773.13
+  },
+  "q3_duplicate_invoice_numbers": {
+    "definition": "(vendor_id, invoice_number) pairs appearing more than once in the invoices table.",
+    "duplicate_count": 15,
+    "duplicates": [
+      {
+        "vendor_id": 8,
+        "invoice_number": "INV004913",
+        "count": 2
+      },
+      {
+        "vendor_id": 12,
+        "invoice_number": "INV003375",
+        "count": 2
+      },
+      {
+        "vendor_id": 53,
+        "invoice_number": "INV004424",
+        "count": 2
+      },
+      {
+        "vendor_id": 97,
+        "invoice_number": "INV001659",
+        "count": 2
+      },
+      {
+        "vendor_id": 136,
+        "invoice_number": "INV000998",
+        "count": 2
+      },
+      {
+        "vendor_id": 185,
+        "invoice_number": "INV000550",
+        "count": 2
+      },
+      {
+        "vendor_id": 255,
+        "invoice_number": "INV001232",
+        "count": 2
+      },
+      {
+        "vendor_id": 277,
+        "invoice_number": "INV003180",
+        "count": 2
+      },
+      {
+        "vendor_id": 300,
+        "invoice_number": "INV002458",
+        "count": 2
+      },
+      {
+        "vendor_id": 316,
+        "invoice_number": "INV000508",
+        "count": 2
+      },
+      {
+        "vendor_id": 357,
+        "invoice_number": "INV002104",
+        "count": 2
+      },
+      {
+        "vendor_id": 407,
+        "invoice_number": "INV004868",
+        "count": 2
+      },
+      {
+        "vendor_id": 416,
+        "invoice_number": "INV001505",
+        "count": 2
+      },
+      {
+        "vendor_id": 428,
+        "invoice_number": "INV000607",
+        "count": 2
+      },
+      {
+        "vendor_id": 496,
+        "invoice_number": "INV004621",
+        "count": 2
+      }
+    ]
+  }
+}
